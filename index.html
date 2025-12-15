@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body class="default-bg">
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="forecast.html">Forecast</a>
+    <a href="favorites.html">Favorites</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <main class="app">
+    <h1>Weather App</h1>
+
+    <div class="controls">
+      <input type="search" id="cityInput" placeholder="Enter city name">
+      <button id="searchBtn">Search</button>
+      <button id="locBtn">Use my location</button>
+    </div>
+
+    <div class="card">
+      <div class="left">
+        <img id="weatherIcon" alt="" />
+        <div>
+          <div class="temp" id="temp">--°C</div>
+          <div class="desc" id="desc">No data</div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="city" id="cityName">—</div>
+        <div class="details" id="details">Humidity: -- • Wind: --</div>
+      </div>
+    </div>
+    <button id="addFavoriteBtn">Add to Favorites</button>
+
+
+    <p id="error" class="error"></p>
+
+  </main>
+  <footer class="footer">
+      <p>© <span id="year"></span> Weather App </p>
+  </footer>
+  
+
+  <script src="app.js"></script>
+  
+</body>
+
+</html>
